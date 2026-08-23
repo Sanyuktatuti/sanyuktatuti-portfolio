@@ -29,10 +29,10 @@ import { IconType } from "react-icons";
 
 export const personalInfo = {
   name: "Sanyukta Tuti",
-  title: "ML/AI Engineer & MS Computer Science @ NYU",
+  title: "Generative AI Engineer @ Pandita AI | MS CS @ NYU",
   email: "sanyuktatuti@gmail.com",
   phone: "+1 (347) 495 4000",
-  roles: ["ML/AI Engineer", "Deep Learning Expert", "Problem Solver"],
+  roles: ["Generative AI Engineer", "AI Researcher", "Problem Solver"],
   socialLinks: {
     linkedin: "https://www.linkedin.com/in/sanyukta-tuti-343ba5201/",
     github: "https://github.com/Sanyuktatuti",

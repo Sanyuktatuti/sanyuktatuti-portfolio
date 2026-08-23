@@ -15,6 +15,7 @@ const MobileMenu = ({ isOpen, onClose, activeSection }: MobileMenuProps) => {
     "About",
     "Education",
     "Experience",
+    "Publications",
     "Skills",
     "Projects",
     "Contact",

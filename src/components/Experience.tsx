@@ -18,10 +18,50 @@ type ExperienceItem = {
 
 const experiences: ExperienceItem[] = [
   {
+    title: "Generative AI Engineer",
+    company: "Pandita AI Inc",
+    location: "California, United States",
+    period: "Jul 2026 – Present",
+    description: [
+      "Contribute to development and evaluation of in-house AI models, focused on reasoning, structured generation, tool use, and domain-specific intelligence.",
+      "Build end-to-end systems that translate natural language into mathematical diagrams, UML, enterprise architecture, and operational workflows.",
+      "Develop agentic AI capabilities including multi-step planning, tool use, workflow orchestration, validation, and autonomous task execution.",
+      "Co-authored Math-Vision Diagrams, a benchmark for evaluating mathematical diagram generation, accepted at ICANN 2026.",
+    ],
+    icon: FaBriefcase,
+    iconBg: "#7c3aed",
+  },
+  {
+    title: "Artificial Intelligence Research Intern",
+    company: "Pandita AI Inc",
+    location: "San Francisco Bay Area, United States",
+    period: "Sep 2025 – May 2026",
+    description: [
+      "Developed a custom LLM (V-Series) for mathematical diagram generation; built a supervised fine-tuning pipeline over 100k+ multimodal samples, improving diagram correctness and consistency by 35–40% on internal benchmarks.",
+      "Built an agentic data + model pipeline automating U-Math dataset curation, visual-subset extraction, and caption generation, cutting manual dataset prep time by 90%+.",
+      "Contributed to R-Series research on constraint-aware diagram generation, designing differentiable geometric-consistency checks that reduced invalid or hallucinated outputs by ~25% in early experiments.",
+    ],
+    icon: FaBriefcase,
+    iconBg: "#0ea5e9",
+  },
+  {
+    title: "Graduate Research Assistant",
+    company: "New York University",
+    location: "New York, United States",
+    period: "Sep 2025 – Apr 2026",
+    description: [
+      "Mentored by Irving Fang (PhD) on multimodal imitation learning for robotic manipulation; built a ROS-based pipeline fusing RGB-D, tactile, vibration, and IMU signals from tele-op demonstrations.",
+      "Prototyped diffusion-based and Transformer (ACT, ALOHA, RVT-2) behavior-cloning policies; ran ablation studies quantifying sensor contributions to contact-rich manipulation.",
+      "Extended the Co-VisiON benchmark to outdoor datasets (DIODE, UASOL, DIML) with occlusion-aware co-visibility graphs and a Dockerized PyTorch+PyG pipeline (DDP/mixed precision, W&B tracking).",
+    ],
+    icon: FaBriefcase,
+    iconBg: "#0891b2",
+  },
+  {
     title: "Artificial Intelligence Researcher — Self-Drive (VIP)",
     company: "NYU Tandon School of Engineering",
     location: "New York, United States",
-    period: "Jan 2025 – Present",
+    period: "Jan 2025 – May 2026",
     description: [
       "Engineered a ROS Noetic-based autonomous navigation stack on TurtleBot3; fine-tuned YOLOv8 with 300+ annotated images.",
       "Implemented ViT-DINO + VLAD retrieval across ~10k frames for target re-ID; integrated A* on a waypoint graph.",

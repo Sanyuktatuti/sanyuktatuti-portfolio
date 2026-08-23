@@ -23,17 +23,20 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Sanyukta Tuti | ML/AI Engineer & MS CS Student",
+  title: "Sanyukta Tuti | Generative AI Engineer & MS CS @ NYU",
   description:
-    "ML/AI Engineer & MS CS Student at NYU with expertise in deep learning, natural language processing, computer vision, data science, and generative AI.",
+    "Generative AI Engineer at Pandita AI and MS CS candidate at NYU, working on LLMs, agentic systems, and robotics research, with publications at ICANN 2026 and WACV 2027.",
   keywords: [
     "Sanyukta Tuti",
+    "Generative AI",
     "Machine Learning",
     "Deep Learning",
-    "Natural Language Processing",
+    "Agentic AI",
+    "LLM Fine-Tuning",
     "Computer Vision",
-    "Generative AI",
+    "Robotics",
     "NYU",
+    "Pandita AI",
     "Python",
     "PyTorch",
     "TensorFlow",
@@ -45,9 +48,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://sanyuktatuti.com", // replace with your custom domain or vercel URL
-    title: "Sanyukta Tuti | ML/AI Engineer & MS CS Student",
+    title: "Sanyukta Tuti | Generative AI Engineer & MS CS @ NYU",
     description:
-      "Portfolio of Sanyukta Tuti — ML/AI Engineer & MS CS Student at NYU specializing in deep learning, CV, NLP, and data science.",
+      "Portfolio of Sanyukta Tuti — Generative AI Engineer at Pandita AI and MS CS candidate at NYU, working on LLMs, agentic systems, and robotics research.",
     siteName: "Sanyukta Tuti Portfolio",
   },
 };

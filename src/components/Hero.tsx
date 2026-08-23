@@ -70,10 +70,10 @@ const Hero = () => {
         >
           <TypingAnimation
             texts={[
-              "ML/AI Engineer & MS Computer Science @ NYU",
-              "Deep Learning Expert",
-              "Building the Future with AI",
-              "Transforming Data into Intelligence",
+              "Generative AI Engineer @ Pandita AI",
+              "AI Researcher & MS CS @ NYU",
+              "Building Agentic AI Systems",
+              "Turning Language into Structured Intelligence",
             ]}
             className="min-h-[2rem] flex items-center justify-center"
             typingSpeed={80}

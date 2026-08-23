@@ -34,10 +34,10 @@ const About = () => {
   };
 
   const currentFocus = [
-    "Efficient ML training & deployment (LoRA/QLoRA, quantization, MLOps)",
-    "Multimodal learning (vision, text, and audio embeddings)",
-    "Generative AI applications (LLMs with RAG & function calling)",
-    "Computer Vision in robotics (perception, SLAM, navigation)",
+    "Agentic AI systems & LLM tool use",
+    "LLM fine-tuning (LoRA/QLoRA), RAG & evaluation",
+    "Robotics: SLAM & visual navigation",
+    "Multimodal imitation learning for robotic manipulation",
   ];
 
   return (
@@ -62,35 +62,34 @@ const About = () => {
         >
           <div className="space-y-6 text-gray-300">
             <p className="text-lg">
-              I'm Sanyukta Tuti, an ML/AI Engineer and current M.S. Computer
-              Science student at NYU Tandon. My passion lies in designing and
-              deploying intelligent systems that blend research-driven
-              innovation with production-grade engineering.
+              I'm Sanyukta Tuti, a Generative AI Engineer at Pandita AI and
+              M.S. Computer Science candidate at NYU Tandon. I build in-house
+              LLMs and agentic systems that turn language into structured,
+              verifiable outputs — mathematical diagrams, UML, enterprise
+              architecture, and operational workflows.
             </p>
 
             <p className="text-lg">
-              Over the past few years, I've worked on projects spanning deep
-              learning, computer vision, natural language processing, and
-              generative AI. I enjoy building pipelines that aren't just
-              academically sound, but also robust, scalable, and impactful in
-              real-world settings. Whether it's fine-tuning large language
-              models with LoRA/QLoRA for efficient inference, optimizing vision
-              models for robotics and navigation, or architecting end-to-end ML
-              workflows that run in production, I'm motivated by measurable
-              improvements in lower latency, higher accuracy, safer systems.
+              My work spans LLM fine-tuning, RAG, agentic orchestration, and
+              evaluation, alongside research in robotics (SLAM and visual
+              navigation) and multimodal imitation learning through NYU's
+              Vertically Integrated Projects program. I enjoy building
+              pipelines that aren't just academically sound, but also robust,
+              scalable, and impactful in real-world settings.
             </p>
 
             <p className="text-lg">
-              Professionally, I've contributed to AI-driven compliance systems,
-              automated root cause analysis pipelines, and multimodal ML
-              embeddings for retrieval and search. In academic and competitive
-              settings, I've achieved milestones like 84.77% test accuracy on
-              Kaggle (AG News) and led robotics research teams to 1st-place
-              finishes in navigation challenges.
+              Previously at Cisco, I built production ML systems for network
+              forecasting, incident intelligence, and compliance automation —
+              including an RCA and ticket-clustering pipeline that cut Level 2
+              escalations by ~31%, and an LLM-powered compliance assistant
+              that reduced misconfigurations by ~30% across pilot deployments.
             </p>
 
             <p className="text-lg">
-              My broader goal is to bridge cutting-edge AI research with
+              My research on LLM mathematical diagram generation has been
+              accepted at ICANN 2026 and is currently under review at WACV
+              2027. My broader goal is to bridge cutting-edge AI research with
               scalable, production-ready systems that solve real business and
               societal challenges.
             </p>

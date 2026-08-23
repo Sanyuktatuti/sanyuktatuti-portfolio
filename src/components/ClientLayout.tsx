@@ -6,6 +6,7 @@ import Hero from "./Hero";
 import About from "./About";
 import Education from "./Education";
 import Experience from "./Experience";
+import Publications from "./Publications";
 import Skills from "./Skills";
 import EnhancedSkills from "./EnhancedSkills";
 import Projects from "./Projects";
@@ -80,6 +81,16 @@ export default function ClientLayout() {
                 delay={0.3}
               >
                 <Experience />
+              </SectionRevealWrapper>
+            </section>
+
+            <section id="publications" className="relative min-h-screen">
+              <div className="absolute inset-0 bg-[#030014]/50 backdrop-blur-[8px]" />
+              <SectionRevealWrapper
+                className="relative z-10 container mx-auto"
+                delay={0.35}
+              >
+                <Publications />
               </SectionRevealWrapper>
             </section>
 

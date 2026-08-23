@@ -11,6 +11,7 @@ const FloatingNavDots = () => {
     { id: "about", label: "About", icon: "👨‍💻" },
     { id: "education", label: "Education", icon: "🎓" },
     { id: "experience", label: "Experience", icon: "💼" },
+    { id: "publications", label: "Publications", icon: "📄" },
     { id: "skills", label: "Skills", icon: "🛠️" },
     { id: "projects", label: "Projects", icon: "🚀" },
     { id: "contact", label: "Contact", icon: "📧" },
