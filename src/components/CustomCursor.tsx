@@ -1,21 +1,24 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef } from "react";
 
 const CustomCursor = () => {
-  const [position, setPosition] = useState({ x: 0, y: 0 });
-  const [isHovering, setIsHovering] = useState(false);
+  const cursorRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    const cursor = cursorRef.current;
+    if (!cursor) return;
+
     const updateCursor = (e: MouseEvent) => {
-      setPosition({ x: e.clientX, y: e.clientY });
+      cursor.style.left = `${e.clientX}px`;
+      cursor.style.top = `${e.clientY}px`;
     };
 
     const updateHoverState = (e: MouseEvent) => {
       const target = e.target as HTMLElement;
-      setIsHovering(
-        target.closest(".section-hover, .link-hover, .card-hover, button, a") !== null
-      );
+      const isHovering =
+        target.closest(".section-hover, .link-hover, .card-hover, button, a") !== null;
+      cursor.classList.toggle("hover", isHovering);
     };
 
     window.addEventListener("mousemove", updateCursor);
@@ -27,15 +30,7 @@ const CustomCursor = () => {
     };
   }, []);
 
-  return (
-    <div
-      className={`custom-cursor ${isHovering ? "hover" : ""}`}
-      style={{
-        left: `${position.x}px`,
-        top: `${position.y}px`,
-      }}
-    />
-  );
+  return <div ref={cursorRef} className="custom-cursor" />;
 };
 
 export default CustomCursor;
