@@ -13,6 +13,8 @@ interface Particle {
   color: string;
 }
 
+const MAX_PARTICLES = 150;
+
 const InteractiveParticles = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const particlesRef = useRef<Particle[]>([]);
@@ -53,14 +55,15 @@ const InteractiveParticles = () => {
       mouseRef.current = { x: e.clientX, y: e.clientY };
       
       // Create particles at mouse position
-      if (Math.random() < 0.3) {
+      if (Math.random() < 0.3 && particlesRef.current.length < MAX_PARTICLES) {
         particlesRef.current.push(createParticle(e.clientX, e.clientY));
       }
     };
 
     const handleClick = (e: MouseEvent) => {
       // Create burst of particles on click
-      for (let i = 0; i < 15; i++) {
+      const burstSize = Math.min(15, MAX_PARTICLES - particlesRef.current.length);
+      for (let i = 0; i < burstSize; i++) {
         particlesRef.current.push(createParticle(
           e.clientX + (Math.random() - 0.5) * 20,
           e.clientY + (Math.random() - 0.5) * 20
@@ -86,8 +89,6 @@ const InteractiveParticles = () => {
           ctx.save();
           ctx.globalAlpha = particle.life;
           ctx.fillStyle = particle.color;
-          ctx.shadowColor = particle.color;
-          ctx.shadowBlur = 10;
           ctx.beginPath();
           ctx.arc(particle.x, particle.y, particle.size, 0, Math.PI * 2);
           ctx.fill();
@@ -98,7 +99,7 @@ const InteractiveParticles = () => {
       });
 
       // Add background ambient particles
-      if (Math.random() < 0.05) {
+      if (Math.random() < 0.05 && particlesRef.current.length < MAX_PARTICLES) {
         particlesRef.current.push(createParticle(
           Math.random() * canvas.width,
           Math.random() * canvas.height
