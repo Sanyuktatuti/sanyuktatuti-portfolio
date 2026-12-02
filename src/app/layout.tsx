@@ -25,7 +25,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Sanyukta Tuti | Generative AI Engineer & MS CS @ NYU",
   description:
-    "Generative AI Engineer at Pandita AI and MS CS candidate at NYU, working on LLMs, agentic systems, and robotics research, with publications at ICANN 2026 and WACV 2027.",
+    "Generative AI Engineer at Pandita AI and MS CS candidate at NYU, working on LLMs, agentic systems, and robotics research, with research accepted at ICANN 2026.",
   keywords: [
     "Sanyukta Tuti",
     "Generative AI",

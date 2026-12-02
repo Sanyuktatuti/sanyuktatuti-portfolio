@@ -88,10 +88,9 @@ const About = () => {
 
             <p className="text-lg">
               My research on LLM mathematical diagram generation has been
-              accepted at ICANN 2026 and is currently under review at WACV
-              2027. My broader goal is to bridge cutting-edge AI research with
-              scalable, production-ready systems that solve real business and
-              societal challenges.
+              accepted at ICANN 2026. My broader goal is to bridge
+              cutting-edge AI research with scalable, production-ready systems
+              that solve real business and societal challenges.
             </p>
 
             <div className="mt-8">

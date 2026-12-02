@@ -29,18 +29,6 @@ const publications: Publication[] = [
     link: "https://arxiv.org/abs/2608.08964",
     linkLabel: "arXiv:2608.08964",
   },
-  {
-    title:
-      "Beyond Fixed Vocabularies: An Annotation-Free Benchmark and Metric for LLM-Proposed Per-Problem Verification of Math Diagrams",
-    authors:
-      "Shahrzad Esmat, Kiran Byadarhaly, Aryan Mistry, Sanyukta Tuti, Harish Kashyap",
-    venue: "Under review, WACV 2027 (Evaluations and Datasets Track)",
-    status: "under-review",
-    description:
-      "Introduces MathFigBench, an annotation-free benchmark of 217 geometry problems with machine-generated diagrams, and REACH, a metric that scores diagram-verification criteria on precision, discrimination, and vacuity separately.",
-    link: "https://openreview.net/forum?id=dgsq67F6XO",
-    linkLabel: "OpenReview",
-  },
 ];
 
 const Publications = () => {
